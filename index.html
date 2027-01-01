@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>When ChatGPT Has a Face | Cypsy29</title>
+  <meta name="description" content="Do people treat an AI virtual human as a social partner? This project compares playing a game with a virtual human and with another person." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Cypsy29" />
+  <meta property="og:title" content="When ChatGPT Has a Face: Are LLM-Driven Virtual Humans Treated as Social Partners?" />
+  <meta property="og:description" content="Do people treat an AI virtual human as a social partner? This project compares playing a game with a virtual human and with another person." />
+  <meta property="og:url" content="https://cleon-asu.github.io/Cypsy29/" />
+  <meta property="og:image" content="https://cleon-asu.github.io/Cypsy29/assets/img/share-home.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="When ChatGPT Has a Face: Are LLM-Driven Virtual Humans Treated as Social Partners?" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/mark.svg" />
+  <script>
+    // Set the theme before the page is drawn, so it does not flash.
+    (() => {
+      let saved = null;
+      try { saved = localStorage.getItem("cypsy-theme"); } catch {}
+      const dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.classList.toggle("dark", dark);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..600&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400..600&amp;display=swap" />
+  <link rel="stylesheet" href="assets/css/dots.css" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body id="top">
+  <header class="site-header wrap glass">
+    <div class="bar">
+      <a href="#top" class="brand">
+        <svg viewBox="0 0 38 24" aria-hidden="true"><circle class="person" cx="12" cy="12" r="11"/><g class="virtual"><circle cx="24.2" cy="2.9" r="1.25"/><circle cx="27.8" cy="2.9" r="1.25"/><circle cx="19.0" cy="5.9" r="1.25"/><circle cx="22.5" cy="5.9" r="1.25"/><circle cx="26.0" cy="5.9" r="1.25"/><circle cx="29.5" cy="5.9" r="1.25"/><circle cx="33.0" cy="5.9" r="1.25"/><circle cx="17.2" cy="9.0" r="1.25"/><circle cx="20.8" cy="9.0" r="1.25"/><circle cx="24.2" cy="9.0" r="1.25"/><circle cx="27.8" cy="9.0" r="1.25"/><circle cx="31.2" cy="9.0" r="1.25"/><circle cx="34.8" cy="9.0" r="1.25"/><circle cx="19.0" cy="12.0" r="1.25"/><circle cx="22.5" cy="12.0" r="1.25"/><circle cx="26.0" cy="12.0" r="1.25"/><circle cx="29.5" cy="12.0" r="1.25"/><circle cx="33.0" cy="12.0" r="1.25"/><circle cx="17.2" cy="15.0" r="1.25"/><circle cx="20.8" cy="15.0" r="1.25"/><circle cx="24.2" cy="15.0" r="1.25"/><circle cx="27.8" cy="15.0" r="1.25"/><circle cx="31.2" cy="15.0" r="1.25"/><circle cx="34.8" cy="15.0" r="1.25"/><circle cx="19.0" cy="18.1" r="1.25"/><circle cx="22.5" cy="18.1" r="1.25"/><circle cx="26.0" cy="18.1" r="1.25"/><circle cx="29.5" cy="18.1" r="1.25"/><circle cx="33.0" cy="18.1" r="1.25"/><circle cx="24.2" cy="21.1" r="1.25"/><circle cx="27.8" cy="21.1" r="1.25"/></g></svg>
+        Cypsy29
+      </a>
+
+      <nav id="siteNav" class="site-nav glass" aria-label="Site">
+        <a href="#top" class="active" aria-current="page">Main study</a>
+        <a href="#publications" data-nav="publications">Publications</a>
+        <a href="6ICHP/index.html">AI personas talk</a>
+        <a href="projects/index.html">Projects</a>
+      </nav>
+
+      <div class="header-tools">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch between light and dark">
+          <svg class="icon when-light" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.5 11.8A6.8 6.8 0 0 1 8.2 3.5a6.8 6.8 0 1 0 8.3 8.3z"/></svg>
+          <svg class="icon when-dark" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.2"/><path d="M10 2.5v1.5M10 16v1.5M2.5 10H4M16 10h1.5M4.7 4.7l1 1M14.3 14.3l1 1M4.7 15.3l1-1M14.3 5.7l1-1"/></svg>
+        </button>
+        <button id="mobileMenuBtn" class="icon-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="siteNav">
+          <svg class="icon when-closed" viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 6h13M3.5 10h13M3.5 14h13"/></svg>
+          <svg class="icon when-open" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <h1>
+          When ChatGPT Has a Face:
+          <span class="subtitle">Are LLM-Driven Virtual Humans Treated as Social Partners?</span>
+        </h1>
+      </div>
+      <div class="hero-art" data-people="1" aria-hidden="true">
+        <i class="sphere sphere-person"></i>
+        <i class="sphere sphere-virtual"></i>
+        <canvas></canvas>
+      </div>
+      <div class="hero-copy">
+        <p class="authors">Alexandre Rodrigues<sup>1,2,3,4</sup>, Carlos Leon<sup>1,2,3,4</sup>, Pedro Gamito<sup>1</sup> and Thomas&nbsp;D.&nbsp;Parsons<sup>4</sup></p>
+        <ul class="affiliations">
+          <li><sup>1</sup> Universidade Lusófona, Portugal</li>
+          <li><sup>2</sup> Universitat de Barcelona, Spain</li>
+          <li><sup>3</sup> Université Paris Cité, France</li>
+          <li><sup>4</sup> Computational Neuropsychology and Simulation (CNS) Laboratory, Arizona State University, Tempe, AZ 85004, USA</li>
+        </ul>
+      </div>
+
+      <nav class="parts glass" aria-label="Parts of this project">
+        <a href="#publications">
+          <strong>Publications <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></strong>
+          <span>Two papers from 2026: the research platform, and a study of AI agents with personas.</span>
+        </a>
+        <a href="6ICHP/index.html">
+          <strong>AI personas talk <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></strong>
+          <span>Slides and a short summary from the 6th International Conference on Philosophy of Mind.</span>
+        </a>
+        <a href="projects/index.html">
+          <strong>Projects in progress <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></strong>
+          <span>Virtual humans the team is building, including the guide shown at Cypsy29.</span>
+        </a>
+      </nav>
+    </section>
+
+    <section id="abstract" class="section wrap split">
+      <h2>Abstract</h2>
+      <p class="reading">This project explores whether people treat an AI virtual human as a true social partner when the agent is embodied with a realistic face in virtual reality. We compare responses across Human-VH and Human-Human gameplay conditions to examine social presence, communication behavior, and interaction quality. The main idea is to understand when intelligent virtual humans can approximate human-like social engagement.</p>
+    </section>
+
+    <section id="conditions" class="section wrap">
+      <div class="section-head">
+        <h2>Two conditions, one game</h2>
+        <p class="lead">Solid spheres stand for people. The dotted sphere stands for the virtual human (VH).</p>
+      </div>
+      <div class="pair">
+        <article><div class="figure-card">
+          <i class="sphere sphere-person" aria-hidden="true"></i>
+          <i class="sphere sphere-virtual" aria-hidden="true"></i>
+          <div class="glass">
+            <h3>Human-VH</h3>
+            <p class="muted">A player interacts in virtual reality with an intelligent virtual human that responds in real time through speech, gaze, and expressive behavior.</p>
+          </div>
+        </div></article>
+        <article><div class="figure-card">
+          <i class="sphere sphere-person" aria-hidden="true"></i>
+          <i class="sphere sphere-person" aria-hidden="true"></i>
+          <div class="glass">
+            <h3>Human-Human</h3>
+            <p class="muted">Two players face each other and play the game, with natural communication and competitive interaction.</p>
+          </div>
+        </div></article>
+      </div>
+    </section>
+
+    <section id="guide" class="section wrap has-panel">
+      <div class="stage">
+        <video class="guide-video" controls muted loop playsinline preload="metadata" width="1280" height="720" poster="assets/video/conference-guide.jpg" aria-label="Silent screen recording of the conference guide, a virtual human seated in a virtual office">
+          <source src="assets/video/conference-guide.mp4" type="video/mp4" />
+        </video>
+        <button type="button" class="video-toggle glass" data-state="paused" hidden>
+          <span class="when-playing"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M6 4.5h2.5v11H6zM11.5 4.5H14v11h-2.5z"/></svg></span><span class="when-playing">Pause</span>
+          <span class="when-paused"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M6.5 4.5v11l9-5.5z"/></svg></span><span class="when-paused">Play</span>
+        </button>
+        <div class="stage-panel glass">
+          <h2>Meet the conference guide</h2>
+          <p>A virtual human you can talk to about the conference’s talks and events, shown at Cypsy29.</p>
+          <p class="muted">To show the level of detail that is possible, the guide’s appearance and cloned voice are based on one of the organizers. The team designed the whole pipeline.</p>
+          <div class="actions">
+            <a href="projects/index.html#guide" class="btn btn-main">See how it works <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <p class="stage-note note">Screen recording without sound. The guide’s speech was switched off when it was made.</p>
+    </section>
+
+    <section id="publications" class="section wrap">
+      <div class="section-head">
+        <h2>Publications</h2>
+        <p class="lead">Two papers by the team give the background to this project.</p>
+      </div>
+      <div class="papers">
+        <article class="paper">
+          <p class="muted">Journal article, 2026<br /><em>Annual Review of CyberTherapy and Telemedicine</em>, 24, 409–415</p>
+          <div>
+            <h3>Human–AI Social Interaction: A Multimodal Platform Integrating Virtual Humans, LLMs, and Immersive Virtual Reality</h3>
+            <p class="byline">Alexandre Rodrigues, Carlos Leon, Pedro Gamito and Thomas&nbsp;D.&nbsp;Parsons</p>
+            <p class="summary">Describes the system for comparing the two conditions. People play a repeated Split or Steal game either face to face, using tablets, or in virtual reality with a virtual human that holds a spoken conversation using a large language model. Both versions follow the same steps. Speech, body signals and questionnaire answers are lined up in time, so the two can be compared.</p>
+            <div class="actions">
+            <a href="https://www.arctt.info/volume-24-summer-2026" target="_blank" rel="noreferrer" class="btn">
+              Open the journal volume
+              <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4H4v12h12v-4M11 4h5v5M16 4l-7 7"/></svg>
+            </a>
+            </div>
+          </div>
+        </article>
+        <article class="paper">
+          <p class="muted">Preprint, 2026<br />arXiv:2607.05398</p>
+          <div>
+            <h3>How Personas Can Influence Agents to Play Split or Steal</h3>
+            <p class="byline">Carlos Leon, Alexandre Rodrigues, Pedro Gamito and Thomas&nbsp;D.&nbsp;Parsons</p>
+            <p class="summary">Tests the game without human participants. AI agents given 20 different personas played against a virtual human in European Portuguese. Across 160 sessions, both sides chose Split in about 74% of rounds, and one side exploited the other in fewer than 11%. Results depended on the AI model as well as the persona. They are a baseline for planned studies with people in virtual reality.</p>
+            <div class="actions">
+            <a href="https://arxiv.org/abs/2607.05398" target="_blank" rel="noreferrer" class="btn">
+              Read on arXiv
+              <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4H4v12h12v-4M11 4h5v5M16 4l-7 7"/></svg>
+            </a>
+            <a href="6ICHP/index.html" class="btn">See the talk <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="cite" class="section wrap">
+      <div class="cite">
+        <i class="sphere sphere-person" aria-hidden="true"></i>
+        <i class="sphere sphere-virtual" aria-hidden="true"></i>
+        <div class="glass">
+          <h2>Cite this project</h2>
+          <blockquote id="citation" class="reading">Rodrigues, A. S., Leon, C., Ou, L., Gamito, P., &amp; Parsons, T. D. (2026, June 17). Human–Virtual Human and Human–Human Interaction in a Prisoner’s Dilemma: A Multimodal Comparison. Retrieved from osf.io/n45kt</blockquote>
+          <div class="actions">
+            <button id="copyCitation" type="button" class="btn btn-main"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><rect x="7" y="7" width="9" height="9" rx="1.5"/><path d="M13 7V5.5A1.5 1.5 0 0 0 11.5 4h-6A1.5 1.5 0 0 0 4 5.5v6A1.5 1.5 0 0 0 5.5 13H7"/></svg> Copy citation</button>
+            <a href="https://osf.io/n45kt/" target="_blank" rel="noreferrer" class="btn">
+              Open the OSF project
+              <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4H4v12h12v-4M11 4h5v5M16 4l-7 7"/></svg>
+            </a>
+            <p id="citationStatus" class="status muted" role="status"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="acknowledge" class="section wrap split">
+      <h2>Acknowledgements</h2>
+      <p class="lead">We thank the professors, participants, and lab members involved throughout the completion of this project for their valuable contributions to its design, execution, and analysis. This work was carried out through a collaboration between Arizona State University and Universidade Lusófona.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Cypsy29 Project Team</p>
+      <nav aria-label="Footer">
+        <a href="#publications">Publications</a>
+        <a href="6ICHP/index.html">AI personas talk</a>
+        <a href="projects/index.html">Projects</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="assets/js/glass.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

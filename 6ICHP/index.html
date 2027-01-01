@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>How Personas Can Influence Agents to Play Split or Steal | Cypsy29</title>
+  <meta name="description" content="Slides and summary of a study on how persona prompts change the way AI agents play Split or Steal against a virtual human." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Cypsy29" />
+  <meta property="og:title" content="How Personas Can Influence Agents to Play Split or Steal" />
+  <meta property="og:description" content="Slides and summary of a study on how persona prompts change the way AI agents play Split or Steal against a virtual human." />
+  <meta property="og:url" content="https://cleon-asu.github.io/Cypsy29/6ICHP/" />
+  <meta property="og:image" content="https://cleon-asu.github.io/Cypsy29/assets/img/share-6ichp.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="How Personas Can Influence Agents to Play Split or Steal" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="../assets/img/mark.svg" />
+  <script>
+    // Set the theme before the page is drawn, so it does not flash.
+    (() => {
+      let saved = null;
+      try { saved = localStorage.getItem("cypsy-theme"); } catch {}
+      const dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.classList.toggle("dark", dark);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..600&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400..600&amp;display=swap" />
+  <link rel="stylesheet" href="../assets/css/dots.css" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body id="top">
+  <header class="site-header wrap glass">
+    <div class="bar">
+      <a href="../index.html" class="brand">
+        <svg viewBox="0 0 38 24" aria-hidden="true"><circle class="person" cx="12" cy="12" r="11"/><g class="virtual"><circle cx="24.2" cy="2.9" r="1.25"/><circle cx="27.8" cy="2.9" r="1.25"/><circle cx="19.0" cy="5.9" r="1.25"/><circle cx="22.5" cy="5.9" r="1.25"/><circle cx="26.0" cy="5.9" r="1.25"/><circle cx="29.5" cy="5.9" r="1.25"/><circle cx="33.0" cy="5.9" r="1.25"/><circle cx="17.2" cy="9.0" r="1.25"/><circle cx="20.8" cy="9.0" r="1.25"/><circle cx="24.2" cy="9.0" r="1.25"/><circle cx="27.8" cy="9.0" r="1.25"/><circle cx="31.2" cy="9.0" r="1.25"/><circle cx="34.8" cy="9.0" r="1.25"/><circle cx="19.0" cy="12.0" r="1.25"/><circle cx="22.5" cy="12.0" r="1.25"/><circle cx="26.0" cy="12.0" r="1.25"/><circle cx="29.5" cy="12.0" r="1.25"/><circle cx="33.0" cy="12.0" r="1.25"/><circle cx="17.2" cy="15.0" r="1.25"/><circle cx="20.8" cy="15.0" r="1.25"/><circle cx="24.2" cy="15.0" r="1.25"/><circle cx="27.8" cy="15.0" r="1.25"/><circle cx="31.2" cy="15.0" r="1.25"/><circle cx="34.8" cy="15.0" r="1.25"/><circle cx="19.0" cy="18.1" r="1.25"/><circle cx="22.5" cy="18.1" r="1.25"/><circle cx="26.0" cy="18.1" r="1.25"/><circle cx="29.5" cy="18.1" r="1.25"/><circle cx="33.0" cy="18.1" r="1.25"/><circle cx="24.2" cy="21.1" r="1.25"/><circle cx="27.8" cy="21.1" r="1.25"/></g></svg>
+        Cypsy29
+      </a>
+
+      <nav id="siteNav" class="site-nav glass" aria-label="Site">
+        <a href="../index.html">Main study</a>
+        <a href="../index.html#publications">Publications</a>
+        <a href="#top" class="active" aria-current="page">AI personas talk</a>
+        <a href="../projects/index.html">Projects</a>
+      </nav>
+
+      <div class="header-tools">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch between light and dark">
+          <svg class="icon when-light" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.5 11.8A6.8 6.8 0 0 1 8.2 3.5a6.8 6.8 0 1 0 8.3 8.3z"/></svg>
+          <svg class="icon when-dark" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.2"/><path d="M10 2.5v1.5M10 16v1.5M2.5 10H4M16 10h1.5M4.7 4.7l1 1M14.3 14.3l1 1M4.7 15.3l1-1M14.3 5.7l1-1"/></svg>
+        </button>
+        <button id="mobileMenuBtn" class="icon-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="siteNav">
+          <svg class="icon when-closed" viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 6h13M3.5 10h13M3.5 14h13"/></svg>
+          <svg class="icon when-open" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <h1 class="h1-long">How Personas Can Influence Agents to Play Split or Steal</h1>
+        <p class="lead">A talk from the 6th International Conference on Philosophy of Mind (6ICHP), on how persona prompts change the way AI agents play against a virtual human.</p>
+      </div>
+      <div class="hero-art" data-people="0" aria-hidden="true">
+        <i class="sphere sphere-virtual"></i>
+        <i class="sphere sphere-virtual"></i>
+        <canvas></canvas>
+      </div>
+      <div class="hero-copy">
+        <p class="authors">Carlos Leon, Alexandre Rodrigues, Pedro Gamito and Thomas&nbsp;D.&nbsp;Parsons</p>
+        <div class="actions">
+          <a href="#slides" class="btn btn-main">See the slides <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+          <a href="https://arxiv.org/abs/2607.05398" target="_blank" rel="noreferrer" class="btn">
+              Read the paper
+              <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4H4v12h12v-4M11 4h5v5M16 4l-7 7"/></svg>
+            </a>
+        </div>
+      </div>
+
+      <dl class="facts glass">
+        <div><dt>160</dt><dd>sessions</dd></div>
+        <div><dt>74%</dt><dd>of rounds ended in a mutual Split</dd></div>
+        <div><dt>&lt;11%</dt><dd>of rounds had one side exploiting the other</dd></div>
+      </dl>
+    </section>
+
+    <section id="overview" class="section wrap">
+      <h2>Overview <span lang="pt">/ Visão geral</span></h2>
+      <div class="columns">
+        <div>
+          <h3>English</h3>
+          <p>This work tested persona prompts in an iterated Split or Steal game where agents interacted with a virtual human. Four open models were evaluated at two temperatures while the virtual human used GPT-4.1 mini. Cooperation dominated outcomes, with model and persona differences shaping strategy.</p>
+        </div>
+        <div lang="pt">
+          <h3>Português</h3>
+          <p>Este trabalho avaliou prompts de persona num jogo iterado de Split or Steal, onde agentes interagiram com um humano virtual. Foram testados quatro modelos abertos em duas temperaturas, enquanto o humano virtual usou GPT-4.1 mini. A cooperação dominou os resultados, com diferenças de modelo e persona a influenciarem a estratégia.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="slides" class="section wrap">
+      <div class="section-head">
+        <h2>Slides</h2>
+        <p class="lead">Browse all 32 slides with the buttons, the small previews, the arrow keys or a swipe.</p>
+      </div>
+      <div class="viewer glass" data-slide-viewer data-total-slides="32">
+        <div class="slide-stage" id="slideStage">
+          <img id="slideImage" src="1.png" width="1920" height="1080" alt="Slide 1 of 32, How Personas Can Influence Agents to Play Split or Steal" decoding="async" />
+        </div>
+        <div class="slide-controls">
+          <button id="slidePrev" class="btn" type="button"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M16 10H4M9 5l-5 5 5 5"/></svg> Previous</button>
+          <input id="slideRange" type="range" min="1" max="32" step="1" value="1" aria-label="Slide" />
+          <div class="slide-status">
+            <span id="slideCounter" role="status">1 / 32</span>
+            <a id="slideOpen" href="1.png" target="_blank" rel="noreferrer">Full size</a>
+          </div>
+          <button id="slideNext" class="btn" type="button">Next <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></button>
+        </div>
+        <div id="slideThumbs" class="slide-thumbs" role="group" aria-label="All slides"></div>
+      </div>
+    </section>
+
+    <section id="findings" class="section wrap">
+      <h2>Key findings <span lang="pt">/ Resultados principais</span></h2>
+      <div class="columns columns-4">
+        <div>
+          <h3>Cooperation first</h3>
+          <p>Mutual Split outcomes occurred in roughly 74% of rounds across sessions.</p>
+        </div>
+        <div>
+          <h3>Model differences</h3>
+          <p>phi4 and Ministral stayed more cooperative, while Gemma models varied more by context.</p>
+        </div>
+        <div>
+          <h3>Persona effect</h3>
+          <p>Prosocial and Principled personas were more cooperative; Analytical personas exploited more.</p>
+        </div>
+        <div>
+          <h3>Dialogue signal</h3>
+          <p>Friendship language aligned with Split, while money and vengeance terms aligned with Steal.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="dataset" class="section wrap">
+      <div class="cite">
+        <i class="sphere sphere-virtual" aria-hidden="true"></i>
+        <i class="sphere sphere-virtual" aria-hidden="true"></i>
+        <div class="glass">
+          <h2>Dataset <span lang="pt">/ Dados</span></h2>
+          <blockquote id="citation" class="reading">Leon, C., &amp; Rodrigues, A. (2026). Game data and annotations from agent and virtual human in a split-or-steal interaction. Zenodo. doi: 10.5281/zenodo.19854671</blockquote>
+          <div class="actions">
+            <a href="https://doi.org/10.5281/zenodo.19854671" target="_blank" rel="noreferrer" class="btn btn-main">Open the dataset <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4H4v12h12v-4M11 4h5v5M16 4l-7 7"/></svg></a>
+            <button id="copyCitation" type="button" class="btn"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><rect x="7" y="7" width="9" height="9" rx="1.5"/><path d="M13 7V5.5A1.5 1.5 0 0 0 11.5 4h-6A1.5 1.5 0 0 0 4 5.5v6A1.5 1.5 0 0 0 5.5 13H7"/></svg> Copy citation</button>
+            <p id="citationStatus" class="status muted" role="status"></p>
+          </div>
+          <p class="note">Includes annotations from sessions presented at the 6th International Conference on Philosophy of Mind.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Cypsy29 Project Team</p>
+      <nav aria-label="Footer">
+        <a href="../index.html">Main study</a>
+        <a href="../index.html#publications">Publications</a>
+        <a href="../projects/index.html">Projects</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="../assets/js/glass.js"></script>
+  <script src="../assets/js/script.js"></script>
+</body>
+</html>
