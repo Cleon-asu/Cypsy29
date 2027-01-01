@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects in Progress | Cypsy29</title>
+  <meta name="description" content="Virtual humans the team is designing and building, including the conference guide shown at Cypsy29." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Cypsy29" />
+  <meta property="og:title" content="Virtual Human Projects in Progress" />
+  <meta property="og:description" content="Virtual humans the team is designing and building, including the conference guide shown at Cypsy29." />
+  <meta property="og:url" content="https://cleon-asu.github.io/Cypsy29/projects/" />
+  <meta property="og:image" content="https://cleon-asu.github.io/Cypsy29/assets/img/share-projects.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Virtual Human Projects in Progress" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="../assets/img/mark.svg" />
+  <script>
+    // Set the theme before the page is drawn, so it does not flash.
+    (() => {
+      let saved = null;
+      try { saved = localStorage.getItem("cypsy-theme"); } catch {}
+      const dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.classList.toggle("dark", dark);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..600&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400..600&amp;display=swap" />
+  <link rel="stylesheet" href="../assets/css/dots.css" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body id="top">
+  <header class="site-header wrap glass">
+    <div class="bar">
+      <a href="../index.html" class="brand">
+        <svg viewBox="0 0 38 24" aria-hidden="true"><circle class="person" cx="12" cy="12" r="11"/><g class="virtual"><circle cx="24.2" cy="2.9" r="1.25"/><circle cx="27.8" cy="2.9" r="1.25"/><circle cx="19.0" cy="5.9" r="1.25"/><circle cx="22.5" cy="5.9" r="1.25"/><circle cx="26.0" cy="5.9" r="1.25"/><circle cx="29.5" cy="5.9" r="1.25"/><circle cx="33.0" cy="5.9" r="1.25"/><circle cx="17.2" cy="9.0" r="1.25"/><circle cx="20.8" cy="9.0" r="1.25"/><circle cx="24.2" cy="9.0" r="1.25"/><circle cx="27.8" cy="9.0" r="1.25"/><circle cx="31.2" cy="9.0" r="1.25"/><circle cx="34.8" cy="9.0" r="1.25"/><circle cx="19.0" cy="12.0" r="1.25"/><circle cx="22.5" cy="12.0" r="1.25"/><circle cx="26.0" cy="12.0" r="1.25"/><circle cx="29.5" cy="12.0" r="1.25"/><circle cx="33.0" cy="12.0" r="1.25"/><circle cx="17.2" cy="15.0" r="1.25"/><circle cx="20.8" cy="15.0" r="1.25"/><circle cx="24.2" cy="15.0" r="1.25"/><circle cx="27.8" cy="15.0" r="1.25"/><circle cx="31.2" cy="15.0" r="1.25"/><circle cx="34.8" cy="15.0" r="1.25"/><circle cx="19.0" cy="18.1" r="1.25"/><circle cx="22.5" cy="18.1" r="1.25"/><circle cx="26.0" cy="18.1" r="1.25"/><circle cx="29.5" cy="18.1" r="1.25"/><circle cx="33.0" cy="18.1" r="1.25"/><circle cx="24.2" cy="21.1" r="1.25"/><circle cx="27.8" cy="21.1" r="1.25"/></g></svg>
+        Cypsy29
+      </a>
+
+      <nav id="siteNav" class="site-nav glass" aria-label="Site">
+        <a href="../index.html">Main study</a>
+        <a href="../index.html#publications">Publications</a>
+        <a href="../6ICHP/index.html">AI personas talk</a>
+        <a href="#top" class="active" aria-current="page">Projects</a>
+      </nav>
+
+      <div class="header-tools">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch between light and dark">
+          <svg class="icon when-light" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.5 11.8A6.8 6.8 0 0 1 8.2 3.5a6.8 6.8 0 1 0 8.3 8.3z"/></svg>
+          <svg class="icon when-dark" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.2"/><path d="M10 2.5v1.5M10 16v1.5M2.5 10H4M16 10h1.5M4.7 4.7l1 1M14.3 14.3l1 1M4.7 15.3l1-1M14.3 5.7l1-1"/></svg>
+        </button>
+        <button id="mobileMenuBtn" class="icon-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="siteNav">
+          <svg class="icon when-closed" viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 6h13M3.5 10h13M3.5 14h13"/></svg>
+          <svg class="icon when-open" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <h1>Projects in progress</h1>
+      <p class="lead">Virtual humans the team is designing and building, from the conference guide shown at Cypsy29 to ideas for teaching and relaxation.</p>
+      <nav class="on-page" aria-label="On this page">
+        <a href="#guide">Conference guide</a>
+        <a href="#more">Other projects</a>
+        <a href="#topics">Topics</a>
+      </nav>
+    </section>
+
+    <section id="guide" class="section section-first wrap">
+      <div class="section-head">
+        <h2>Conference guide</h2>
+        <p class="lead">Shown at the Cypsy29 conference. People talk with a virtual human to find out about the conference’s talks and events. The team designed the whole pipeline.</p>
+      </div>
+      <div class="stage">
+        <video id="guideVideo" class="guide-video" controls muted loop playsinline preload="metadata" width="1280" height="720" poster="../assets/video/conference-guide.jpg" aria-label="Silent screen recording of the conference guide, a virtual human seated in a virtual office">
+          <source src="../assets/video/conference-guide.mp4" type="video/mp4" />
+        </video>
+        <button type="button" class="video-toggle glass" data-state="paused" hidden>
+          <span class="when-playing"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M6 4.5h2.5v11H6zM11.5 4.5H14v11h-2.5z"/></svg></span><span class="when-playing">Pause</span>
+          <span class="when-paused"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M6.5 4.5v11l9-5.5z"/></svg></span><span class="when-paused">Play</span>
+        </button>
+        <ol class="chapters glass" aria-label="What the recording shows">
+          <li>
+            <button type="button" class="chapter" data-start="0">
+              <strong>Meet the guide</strong>
+              <span>A virtual human seated in a virtual office.</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="chapter" data-start="4.7">
+              <strong>Choose a language</strong>
+              <span>English, German, Spanish, Portuguese, French or Italian.</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="chapter" data-start="8.6">
+              <strong>Press Talk and ask</strong>
+              <span>Ask about the talks and events at the conference.</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="chapter" data-start="11.4">
+              <strong>Look at the detail</strong>
+              <span>The appearance and cloned voice are based on one of the organizers.</span>
+            </button>
+          </li>
+        </ol>
+      </div>
+      <p class="stage-note note">Screen recording without sound. The guide’s speech was switched off when it was made.</p>
+    </section>
+
+    <section id="more" class="section wrap">
+      <h2>Other projects</h2>
+      <div class="pair">
+        <article><div class="figure-card">
+          <i class="sphere sphere-learn" aria-hidden="true"></i>
+          <div class="glass">
+            <h3>Educational virtual human</h3>
+            <p>A tutor that adapts its explanations to guide people through complex concepts.</p>
+            <p class="muted">The focus is on guided explanation, clearing up questions through dialogue, and supporting learning through an approachable virtual human.</p>
+          </div>
+        </div></article>
+        <article><div class="figure-card">
+          <i class="sphere sphere-breath" aria-hidden="true"></i>
+          <div class="glass">
+            <h3>Meditation Master</h3>
+            <p>A guide to relaxation that adapts to the person through physiological signals.</p>
+            <p class="muted">Sessions center on paced breathing, calming instructions and feedback that responds to those signals.</p>
+          </div>
+        </div></article>
+      </div>
+    </section>
+
+    <section id="topics" class="section wrap">
+      <h2>Topics behind the projects</h2>
+      <div class="columns columns-3">
+        <div>
+          <h3>Social foundations</h3>
+          <p>Anthropomorphism, agency, social presence and Theory of Mind when people meet virtual agents.</p>
+        </div>
+        <div>
+          <h3>Measurement</h3>
+          <p>Behavioral, physiological and self-report data, used together in experiments.</p>
+        </div>
+        <div>
+          <h3>System architecture</h3>
+          <p>Game engines, dialogue driven by large language models, speech pipelines, avatars and synchronized biosignals.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Cypsy29 Project Team</p>
+      <nav aria-label="Footer">
+        <a href="../index.html">Main study</a>
+        <a href="../index.html#publications">Publications</a>
+        <a href="../6ICHP/index.html">AI personas talk</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="../assets/js/script.js"></script>
+</body>
+</html>
