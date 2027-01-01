@@ -697,3 +697,41 @@ main section[id] {
     min-width: 4.5rem;
   }
 }
+.guide-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 1rem;
+  background: rgb(15 23 42);
+}
+
+.guide-step {
+  width: 100%;
+  border-radius: 0.875rem;
+  padding: 0.875rem 1rem;
+  text-align: left;
+  transition: background-color 180ms ease;
+}
+
+.guide-step:hover {
+  background: rgb(37 99 235 / 0.06);
+}
+
+.guide-step[aria-current] {
+  background: rgb(37 99 235 / 0.12);
+}
+
+.dark .guide-step:hover {
+  background: rgb(96 165 250 / 0.1);
+}
+
+.dark .guide-step[aria-current] {
+  background: rgb(96 165 250 / 0.18);
+}
+
+.guide-video:focus-visible,
+.guide-step:focus-visible {
+  outline: 2px solid rgb(37 99 235);
+  outline-offset: 2px;
+}

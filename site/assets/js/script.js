@@ -320,3 +320,45 @@ function initializeSlideViewer() {
 }
 
 initializeSlideViewer();
+
+// Guide recording: play while on screen, unless the visitor paused it or prefers less motion.
+document.querySelectorAll(".guide-video").forEach((video) => {
+  let pausedByVisitor = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let onScreen = false;
+
+  video.addEventListener("pause", () => {
+    if (onScreen && !document.hidden) pausedByVisitor = true;
+  });
+  video.addEventListener("play", () => {
+    if (onScreen) pausedByVisitor = false;
+  });
+
+  new IntersectionObserver(([entry]) => {
+    onScreen = entry.isIntersecting;
+    if (!onScreen) video.pause();
+    else if (!pausedByVisitor) video.play().catch(() => {});
+  }, { threshold: 0.4 }).observe(video);
+});
+
+const guideVideo = document.getElementById("guideVideo");
+const guideSteps = [...document.querySelectorAll(".guide-step")];
+
+if (guideVideo && guideSteps.length) {
+  const markStep = () => {
+    const current = guideSteps.findLast((step) => guideVideo.currentTime + 0.05 >= Number(step.dataset.start));
+    guideSteps.forEach((step) => {
+      if (step === current) step.setAttribute("aria-current", "step");
+      else step.removeAttribute("aria-current");
+    });
+  };
+
+  guideVideo.addEventListener("timeupdate", markStep);
+  guideVideo.addEventListener("seeked", markStep);
+  guideSteps.forEach((step) => {
+    step.addEventListener("click", () => {
+      guideVideo.currentTime = Number(step.dataset.start);
+      guideVideo.play().catch(() => {});
+    });
+  });
+  markStep();
+}
