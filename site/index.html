@@ -46,22 +46,19 @@
 <body class="bg-background-light dark:bg-background-dark text-secondary dark:text-slate-200 font-body antialiased">
   <div class="aurora-bg" aria-hidden="true"></div>
 
-  <header class="sticky top-0 z-50 border-b border-white/30 dark:border-white/10 backdrop-blur-xl bg-white/70 dark:bg-slate-950/60">
+  <header class="sticky top-0 z-50 border-b border-slate-200/70 dark:border-white/10 backdrop-blur-xl bg-white/90 dark:bg-slate-950/80">
     <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between gap-4">
-      <a href="#home" class="flex items-center gap-3 group">
+      <a href="#home" class="flex items-center gap-3">
         <span class="size-9 rounded-full bg-primary/10 text-primary flex items-center justify-center">
-          <span class="material-symbols-outlined">view_in_ar</span>
+          <span class="material-symbols-outlined" aria-hidden="true">view_in_ar</span>
         </span>
         <span class="font-display text-xl font-bold text-slate-900 dark:text-white">Cypsy29</span>
       </a>
 
-      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold">
-        <a href="#home" class="nav-link">Home</a>
-        <a href="#abstract" class="nav-link">Abstract</a>
-        <a href="#conditions" class="nav-link">Conditions</a>
-        <a href="#references" class="nav-link">References</a>
-        <a href="#acknowledge" class="nav-link">Acknowledge</a>
-        <a href="6ICHP/index.html" class="nav-link">6ICHP</a>
+      <nav class="hidden md:flex items-center gap-8 font-semibold" aria-label="Site">
+        <a href="#home" class="nav-link active" aria-current="page">Main study</a>
+        <a href="#publications" class="nav-link" data-nav="publications">Publications</a>
+        <a href="6ICHP/index.html" class="nav-link">AI personas talk</a>
         <a href="workshop/index.html" class="nav-link">Workshop</a>
       </nav>
 
@@ -69,9 +66,20 @@
         <button id="themeToggle" class="icon-btn" aria-label="Toggle dark mode">
           <span class="material-symbols-outlined" id="themeIcon">dark_mode</span>
         </button>
-        <a href="#publications" class="hidden sm:inline-flex rounded-full px-5 py-2.5 bg-primary text-white text-sm font-semibold hover:bg-blue-700 transition-colors">Publications</a>
+        <button id="mobileMenuBtn" class="icon-btn md:hidden" aria-label="Menu" aria-expanded="false" aria-controls="mobileNav">
+          <span class="material-symbols-outlined" id="menuIcon">menu</span>
+        </button>
       </div>
     </div>
+
+    <nav id="mobileNav" class="mobile-nav md:hidden" aria-label="Site">
+      <div class="flex flex-col px-6 py-3 text-lg font-semibold">
+        <a href="#home" class="mobile-nav-link active" aria-current="page">Main study</a>
+        <a href="#publications" class="mobile-nav-link" data-nav="publications">Publications</a>
+        <a href="6ICHP/index.html" class="mobile-nav-link">AI personas talk</a>
+        <a href="workshop/index.html" class="mobile-nav-link">Workshop</a>
+      </div>
+    </nav>
   </header>
 
   <main id="home" class="relative overflow-hidden">
@@ -79,7 +87,7 @@
       <div class="text-center">
         <p class="inline-flex items-center gap-2 rounded-full border border-blue-200 dark:border-blue-800 bg-blue-50/80 dark:bg-blue-950/50 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-primary">
           <span class="size-1.5 rounded-full bg-primary animate-pulse"></span>
-          Project Home
+          Main study
         </p>
         <h1 class="mt-6 text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-display font-bold text-slate-900 dark:text-white leading-[1.08]">
           <span class="gradient-text block">When ChatGPT Has a Face:</span>
@@ -102,24 +110,29 @@
           </div>
         </div>
 
-        <div class="mt-10 flex flex-wrap justify-center gap-4">
-          <a href="#publications" id="publicationBtn" class="action-btn action-btn-primary">
-            <span class="material-symbols-outlined text-xl">description</span>
-            Publications
+        <nav class="mt-12 grid md:grid-cols-3 gap-4 text-left" aria-label="Parts of this project">
+          <a href="#publications" class="group rounded-2xl border border-slate-200 dark:border-slate-700 bg-white/80 dark:bg-slate-900/60 p-5 transition-colors hover:border-primary dark:hover:border-blue-400">
+            <span class="flex items-center justify-between gap-3 text-lg font-semibold text-slate-900 dark:text-white group-hover:text-primary dark:group-hover:text-blue-400">
+              Publications
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </span>
+            <span class="mt-2 block text-slate-600 dark:text-slate-300">Two papers from 2026: the research platform, and a study of AI agents with personas.</span>
           </a>
-          <a href="6ICHP/index.html" class="action-btn action-btn-alt">
-            <span class="material-symbols-outlined text-xl">slideshow</span>
-            6ICHP Slides
+          <a href="6ICHP/index.html" class="group rounded-2xl border border-slate-200 dark:border-slate-700 bg-white/80 dark:bg-slate-900/60 p-5 transition-colors hover:border-primary dark:hover:border-blue-400">
+            <span class="flex items-center justify-between gap-3 text-lg font-semibold text-slate-900 dark:text-white group-hover:text-primary dark:group-hover:text-blue-400">
+              AI personas talk
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </span>
+            <span class="mt-2 block text-slate-600 dark:text-slate-300">Slides and a short summary from the 6th International Conference on Philosophy of Mind.</span>
           </a>
-          <a href="workshop/index.html" class="action-btn action-btn-alt">
-            <span class="material-symbols-outlined text-xl">co_present</span>
-            Workshop Site
+          <a href="workshop/index.html" class="group rounded-2xl border border-slate-200 dark:border-slate-700 bg-white/80 dark:bg-slate-900/60 p-5 transition-colors hover:border-primary dark:hover:border-blue-400">
+            <span class="flex items-center justify-between gap-3 text-lg font-semibold text-slate-900 dark:text-white group-hover:text-primary dark:group-hover:text-blue-400">
+              Workshop
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </span>
+            <span class="mt-2 block text-slate-600 dark:text-slate-300">Conversational virtual humans: topics, structure and three example projects.</span>
           </a>
-          <a href="#related-work" id="relatedWorkBtn" class="action-btn action-btn-alt">
-            <span class="material-symbols-outlined text-xl">library_books</span>
-            Related Work
-          </a>
-        </div>
+        </nav>
       </div>
     </section>
 
@@ -161,74 +174,63 @@
       </div>
     </section>
 
-    <section id="publications" class="scroll-mt-24 max-w-6xl mx-auto px-6 pb-20 reveal-on-scroll">
-      <h2 class="section-title text-center">Publications</h2>
-      <div class="mt-10 grid md:grid-cols-2 gap-6">
-        <article class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white/80 dark:bg-slate-900/60 p-6 flex flex-col">
-          <p class="text-sm font-semibold text-primary dark:text-blue-400">Journal article, 2026</p>
-          <h3 class="mt-2 text-xl font-display font-bold leading-snug text-slate-900 dark:text-white">Human–AI Social Interaction: A Multimodal Platform Integrating Virtual Humans, LLMs, and Immersive Virtual Reality</h3>
-          <p class="mt-3 text-slate-600 dark:text-slate-300">Alexandre Rodrigues, Carlos Leon, Pedro Gamito and Thomas D. Parsons</p>
-          <p class="mt-1 mb-6 text-slate-600 dark:text-slate-300"><em>Annual Review of CyberTherapy and Telemedicine</em>, 24, 409–415</p>
-          <a href="https://www.arctt.info/volume-24-summer-2026" target="_blank" rel="noreferrer" class="action-btn action-btn-alt self-start mt-auto">
-            <span class="material-symbols-outlined text-xl" aria-hidden="true">open_in_new</span>
-            Open the journal volume
-          </a>
-        </article>
-        <article class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white/80 dark:bg-slate-900/60 p-6 flex flex-col">
-          <p class="text-sm font-semibold text-primary dark:text-blue-400">Preprint, 2026</p>
-          <h3 class="mt-2 text-xl font-display font-bold leading-snug text-slate-900 dark:text-white">How Personas Can Influence Agents to Play Split or Steal</h3>
-          <p class="mt-3 text-slate-600 dark:text-slate-300">Carlos Leon, Alexandre Rodrigues, Pedro Gamito and Thomas D. Parsons</p>
-          <p class="mt-1 mb-6 text-slate-600 dark:text-slate-300">arXiv:2607.05398</p>
-          <a href="https://arxiv.org/abs/2607.05398" target="_blank" rel="noreferrer" class="action-btn action-btn-alt self-start mt-auto">
-            <span class="material-symbols-outlined text-xl" aria-hidden="true">open_in_new</span>
-            Read on arXiv
-          </a>
-        </article>
+    <section id="publications" class="py-16 px-6 bg-background-off/70 dark:bg-slate-900/40 border-y border-slate-200/70 dark:border-slate-800 reveal-on-scroll">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="section-title text-center">Publications</h2>
+        <p class="mt-4 text-center text-lg text-slate-600 dark:text-slate-300">Two papers by the team give the background to this project.</p>
+        <div class="mt-10 grid md:grid-cols-2 gap-6">
+          <article class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white/80 dark:bg-slate-900/60 p-6 flex flex-col">
+            <p class="font-semibold text-primary dark:text-blue-400">Journal article, 2026</p>
+            <h3 class="mt-2 text-xl font-display font-bold leading-snug text-slate-900 dark:text-white">Human–AI Social Interaction: A Multimodal Platform Integrating Virtual Humans, LLMs, and Immersive Virtual Reality</h3>
+            <p class="mt-3 text-slate-600 dark:text-slate-300">Alexandre Rodrigues, Carlos Leon, Pedro Gamito and Thomas D. Parsons</p>
+            <p class="mt-1 text-slate-600 dark:text-slate-300"><em>Annual Review of CyberTherapy and Telemedicine</em>, 24, 409–415</p>
+            <p class="mt-4 mb-6 leading-relaxed text-slate-700 dark:text-slate-200">Describes the system for comparing the two conditions. People play a repeated Split or Steal game either face to face, using tablets, or in virtual reality with a virtual human that holds a spoken conversation using a large language model. Both versions follow the same steps. Speech, body signals and questionnaire answers are lined up in time, so the two can be compared.</p>
+            <div class="mt-auto flex flex-wrap gap-3">
+            <a href="https://www.arctt.info/volume-24-summer-2026" target="_blank" rel="noreferrer" class="action-btn action-btn-alt">
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">open_in_new</span>
+              Open the journal volume
+            </a>
+            </div>
+          </article>
+          <article class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white/80 dark:bg-slate-900/60 p-6 flex flex-col">
+            <p class="font-semibold text-primary dark:text-blue-400">Preprint, 2026</p>
+            <h3 class="mt-2 text-xl font-display font-bold leading-snug text-slate-900 dark:text-white">How Personas Can Influence Agents to Play Split or Steal</h3>
+            <p class="mt-3 text-slate-600 dark:text-slate-300">Carlos Leon, Alexandre Rodrigues, Pedro Gamito and Thomas D. Parsons</p>
+            <p class="mt-1 text-slate-600 dark:text-slate-300">arXiv:2607.05398</p>
+            <p class="mt-4 mb-6 leading-relaxed text-slate-700 dark:text-slate-200">Tests the game without human participants. AI agents given 20 different personas played against a virtual human in European Portuguese. Across 160 sessions, both sides chose Split in about 74% of rounds, and one side exploited the other in fewer than 11%. Results depended on the AI model as well as the persona. They are a baseline for planned studies with people in virtual reality.</p>
+            <div class="mt-auto flex flex-wrap gap-3">
+            <a href="https://arxiv.org/abs/2607.05398" target="_blank" rel="noreferrer" class="action-btn action-btn-alt">
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">open_in_new</span>
+              Read on arXiv
+            </a>
+            <a href="6ICHP/index.html" class="action-btn action-btn-alt">
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">slideshow</span>
+              See the talk
+            </a>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section id="references" class="py-16 px-6 bg-background-off/70 dark:bg-slate-900/40 border-y border-slate-200/70 dark:border-slate-800 reveal-on-scroll delay-300">
-      <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-8">
-        <div>
-          <h2 class="section-title">References</h2>
-          <div class="mt-6 rounded-xl bg-slate-900 text-slate-300 p-5 text-sm font-mono leading-relaxed relative">
-            <button id="copyBibtex" class="absolute top-3 right-3 inline-flex items-center justify-center rounded-md bg-white/10 hover:bg-white/20 p-1.5">
-              <span class="material-symbols-outlined text-sm text-white">content_copy</span>
-            </button>
-            <pre id="bibtexText" class="whitespace-pre-wrap">Rodrigues, A. S., Leon, C., Ou, L., Gamito, P., &amp; Parsons, T. D. (2026, June 17). Human–Virtual Human and Human–Human Interaction in a Prisoner’s Dilemma: A Multimodal Comparison. Retrieved from osf.io/n45kt</pre>
-          </div>
-          <p id="copyBibtexStatus" class="mt-3 text-sm text-slate-500 dark:text-slate-400"></p>
-        </div>
-
-        <div id="related-work" class="scroll-mt-24">
-          <h3 class="text-2xl font-display font-bold text-slate-900 dark:text-white">Related Work</h3>
-          <p class="mt-6 text-slate-600 dark:text-slate-300">Two papers by the team give the background to this project.</p>
-          <ul class="mt-4 space-y-4 text-slate-600 dark:text-slate-300 leading-relaxed">
-            <li class="rounded-xl border border-slate-200 dark:border-slate-700 bg-white/80 dark:bg-slate-900/60 p-5">
-              <h4 class="font-semibold text-slate-900 dark:text-white">The platform</h4>
-              <p class="mt-2">
-                <a href="https://www.arctt.info/volume-24-summer-2026" target="_blank" rel="noreferrer" class="font-semibold text-primary dark:text-blue-400 hover:underline">Rodrigues, Leon, Gamito and Parsons (2026)</a>
-                describe the system for comparing the two conditions. People play a repeated Split or Steal game either face to face,
-                using tablets, or in virtual reality with a virtual human that holds a spoken conversation using a large language model.
-                Both versions follow the same steps. Speech, body signals and questionnaire answers are lined up in time, so the two can be compared.
-              </p>
-            </li>
-            <li class="rounded-xl border border-slate-200 dark:border-slate-700 bg-white/80 dark:bg-slate-900/60 p-5">
-              <h4 class="font-semibold text-slate-900 dark:text-white">AI agents with personas</h4>
-              <p class="mt-2">
-                <a href="https://arxiv.org/abs/2607.05398" target="_blank" rel="noreferrer" class="font-semibold text-primary dark:text-blue-400 hover:underline">Leon, Rodrigues, Gamito and Parsons (2026)</a>
-                tested the game without human participants. AI agents given 20 different personas played against a virtual human in European Portuguese.
-                Across 160 sessions, both sides chose Split in about 74% of rounds, and one side exploited the other in fewer than 11%.
-                Results depended on the AI model as well as the persona. They are a baseline for planned studies with people in virtual reality.
-              </p>
-            </li>
-          </ul>
-        </div>
+    <section id="cite" class="max-w-3xl mx-auto px-6 pt-16 reveal-on-scroll">
+      <h2 class="section-title text-center">Cite this project</h2>
+      <p id="bibtexText" class="mt-6 rounded-xl border border-slate-200 dark:border-slate-700 bg-white/80 dark:bg-slate-900/60 p-5 leading-relaxed text-slate-700 dark:text-slate-200">Rodrigues, A. S., Leon, C., Ou, L., Gamito, P., &amp; Parsons, T. D. (2026, June 17). Human–Virtual Human and Human–Human Interaction in a Prisoner’s Dilemma: A Multimodal Comparison. Retrieved from osf.io/n45kt</p>
+      <div class="mt-5 flex flex-wrap justify-center gap-3">
+        <button id="copyBibtex" type="button" class="action-btn action-btn-alt">
+          <span class="material-symbols-outlined text-xl" aria-hidden="true">content_copy</span>
+          Copy citation
+        </button>
+        <a href="https://osf.io/n45kt/" target="_blank" rel="noreferrer" class="action-btn action-btn-alt">
+          <span class="material-symbols-outlined text-xl" aria-hidden="true">open_in_new</span>
+          Open the OSF project
+        </a>
       </div>
+      <p id="copyBibtexStatus" class="mt-3 text-center text-slate-600 dark:text-slate-300" role="status"></p>
     </section>
 
     <section id="acknowledge" class="max-w-5xl mx-auto px-6 py-16 reveal-on-scroll">
-      <h2 class="section-title text-center">Acknowledge</h2>
+      <h2 class="section-title text-center">Acknowledgements</h2>
       <p class="mt-6 text-lg text-slate-700 dark:text-slate-300 text-center leading-relaxed">
         We thank the professors, participants, and lab members involved throughout the completion of this project for their valuable contributions to its design, execution, and analysis. This work was carried out through a collaboration between Arizona State University and Universidade Lusófona.
       </p>
@@ -238,7 +240,11 @@
   <footer class="border-t border-slate-200 dark:border-slate-800 py-8 px-6 bg-white/70 dark:bg-slate-950/50 backdrop-blur-lg">
     <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500 dark:text-slate-400">
       <p>© 2026 Cypsy29 Project Team</p>
-      <a href="#home" class="hover:text-primary">Back to top</a>
+      <div class="flex flex-wrap justify-center items-center gap-x-5 gap-y-2">
+        <a href="#publications" class="hover:text-primary">Publications</a>
+        <a href="6ICHP/index.html" class="hover:text-primary">AI personas talk</a>
+        <a href="workshop/index.html" class="hover:text-primary">Workshop</a>
+      </div>
     </div>
   </footer>
 

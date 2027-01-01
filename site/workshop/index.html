@@ -46,33 +46,40 @@
 <body class="bg-background-light dark:bg-background-dark text-secondary dark:text-slate-200 font-body antialiased">
   <div class="aurora-bg" aria-hidden="true"></div>
 
-  <header class="sticky top-0 z-50 border-b border-white/30 dark:border-white/10 backdrop-blur-xl bg-white/80 dark:bg-slate-950/70">
+  <header class="sticky top-0 z-50 border-b border-slate-200/70 dark:border-white/10 backdrop-blur-xl bg-white/90 dark:bg-slate-950/80">
     <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between gap-4">
-      <a href="#home" class="flex items-center gap-3">
+      <a href="../index.html" class="flex items-center gap-3">
         <span class="size-9 rounded-full bg-primary/10 text-primary flex items-center justify-center">
-          <span class="material-symbols-outlined">co_present</span>
+          <span class="material-symbols-outlined" aria-hidden="true">view_in_ar</span>
         </span>
-        <div>
-          <p class="font-display text-xl font-bold text-slate-900 dark:text-white">Cypsy29 Workshop</p>
-          <p class="text-xs uppercase tracking-[0.25em] text-slate-500 dark:text-slate-400">Virtual Humans</p>
-        </div>
+        <span class="font-display text-xl font-bold text-slate-900 dark:text-white">Cypsy29</span>
       </a>
 
-      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold">
-        <a href="#overview" class="nav-link">Overview</a>
-        <a href="#structure" class="nav-link">Structure</a>
-        <a href="#objectives" class="nav-link">Objectives</a>
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="#register" class="nav-link">Program</a>
+      <nav class="hidden md:flex items-center gap-8 font-semibold" aria-label="Site">
+        <a href="../index.html" class="nav-link">Main study</a>
+        <a href="../index.html#publications" class="nav-link">Publications</a>
+        <a href="../6ICHP/index.html" class="nav-link">AI personas talk</a>
+        <a href="#home" class="nav-link active" aria-current="page">Workshop</a>
       </nav>
 
       <div class="flex items-center gap-3">
         <button id="themeToggle" class="icon-btn" aria-label="Toggle dark mode">
           <span class="material-symbols-outlined" id="themeIcon">dark_mode</span>
         </button>
-        <a href="../index.html" class="hidden sm:inline-flex rounded-full px-5 py-2.5 border border-slate-200 dark:border-slate-700 text-sm font-semibold hover:border-primary hover:text-primary transition-colors">Main Site</a>
+        <button id="mobileMenuBtn" class="icon-btn md:hidden" aria-label="Menu" aria-expanded="false" aria-controls="mobileNav">
+          <span class="material-symbols-outlined" id="menuIcon">menu</span>
+        </button>
       </div>
     </div>
+
+    <nav id="mobileNav" class="mobile-nav md:hidden" aria-label="Site">
+      <div class="flex flex-col px-6 py-3 text-lg font-semibold">
+        <a href="../index.html" class="mobile-nav-link">Main study</a>
+        <a href="../index.html#publications" class="mobile-nav-link">Publications</a>
+        <a href="../6ICHP/index.html" class="mobile-nav-link">AI personas talk</a>
+        <a href="#home" class="mobile-nav-link active" aria-current="page">Workshop</a>
+      </div>
+    </nav>
   </header>
 
   <main>
@@ -101,6 +108,14 @@
               Conference Program
             </a>
           </div>
+          <nav class="mt-8 flex flex-wrap gap-x-5 gap-y-2" aria-label="On this page">
+            <span class="text-slate-500 dark:text-slate-400">On this page:</span>
+            <a href="#overview" class="text-primary dark:text-blue-400 hover:underline">Overview</a>
+            <a href="#structure" class="text-primary dark:text-blue-400 hover:underline">Structure</a>
+            <a href="#objectives" class="text-primary dark:text-blue-400 hover:underline">Objectives</a>
+            <a href="#projects" class="text-primary dark:text-blue-400 hover:underline">Projects</a>
+            <a href="#register" class="text-primary dark:text-blue-400 hover:underline">Program</a>
+          </nav>
         </div>
 
         <aside class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white/70 dark:bg-slate-900/60 divide-y divide-slate-100 dark:divide-slate-800 reveal-on-scroll delay-100">
@@ -289,10 +304,6 @@
             <span class="material-symbols-outlined text-xl">event</span>
             Open Program Entry
           </a>
-          <a href="../index.html" class="action-btn action-btn-alt">
-            <span class="material-symbols-outlined text-xl">arrow_back</span>
-            Main Site
-          </a>
         </div>
       </div>
     </section>
@@ -302,9 +313,10 @@
   <footer class="border-t border-slate-200 dark:border-slate-800 py-8 px-6 bg-white/70 dark:bg-slate-950/50 backdrop-blur-lg">
     <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500 dark:text-slate-400">
       <p>&copy; 2026 Cypsy29 Workshop Team</p>
-      <div class="flex items-center gap-4">
-        <a href="#home" class="hover:text-primary">Back to top</a>
-        <a href="../index.html" class="hover:text-primary">Main site</a>
+      <div class="flex flex-wrap justify-center items-center gap-x-5 gap-y-2">
+        <a href="../index.html" class="hover:text-primary">Main study</a>
+        <a href="../index.html#publications" class="hover:text-primary">Publications</a>
+        <a href="../6ICHP/index.html" class="hover:text-primary">AI personas talk</a>
       </div>
     </div>
   </footer>

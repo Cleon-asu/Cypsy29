@@ -107,26 +107,23 @@ copyBibtex?.addEventListener("click", async () => {
 
   try {
     await navigator.clipboard.writeText(content);
-    copyBibtexStatus.textContent = "BibTeX copied.";
+    copyBibtexStatus.textContent = "Citation copied.";
   } catch {
     copyBibtexStatus.textContent = "Clipboard blocked. Copy manually.";
   }
 });
 
-const sectionAnchors = document.querySelectorAll("main section[id]");
-const navLinks = document.querySelectorAll(".nav-link");
+// Home page only: move the menu underline to "Publications" while that section is on screen.
+const publicationsLinks = document.querySelectorAll('[data-nav="publications"]');
+const publicationsSection = document.getElementById("publications");
+const currentPageLinks = document.querySelectorAll('header [aria-current="page"]');
 
-const activeObserver = new IntersectionObserver((entries) => {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) {
-      navLinks.forEach((link) => {
-        link.classList.toggle("active", link.getAttribute("href") === `#${entry.target.id}`);
-      });
-    }
-  });
-}, { threshold: 0.45 });
-
-sectionAnchors.forEach((section) => activeObserver.observe(section));
+if (publicationsSection && publicationsLinks.length) {
+  new IntersectionObserver(([entry]) => {
+    publicationsLinks.forEach((link) => link.classList.toggle("active", entry.isIntersecting));
+    currentPageLinks.forEach((link) => link.classList.toggle("active", !entry.isIntersecting));
+  }, { rootMargin: "-45% 0px -45% 0px" }).observe(publicationsSection);
+}
 
 function initializeSlideViewer() {
   const viewer = document.querySelector("[data-slide-viewer]");
@@ -191,7 +188,16 @@ function initializeSlideViewer() {
     });
 
     const currentThumb = thumbs[currentIndex];
-    currentThumb?.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "nearest" });
+    if (currentThumb) {
+      // Scroll the thumbnail strip only. scrollIntoView would also move the whole page.
+      const strip = slideThumbs.getBoundingClientRect();
+      const thumb = currentThumb.getBoundingClientRect();
+      slideThumbs.scrollBy({
+        left: thumb.left - strip.left - (strip.width - thumb.width) / 2,
+        top: thumb.top - strip.top - (strip.height - thumb.height) / 2,
+        behavior: "smooth"
+      });
+    }
   }
 
   function updateControlState() {

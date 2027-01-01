@@ -65,6 +65,11 @@ img {
   border-radius: 999px;
 }
 
+/* Keep headings clear of the sticky header after a jump. */
+main section[id] {
+  scroll-margin-top: 2.5rem;
+}
+
 .section-title {
   font-size: 1.875rem;
   line-height: 2.25rem;
@@ -579,8 +584,18 @@ img {
   border-color: rgb(51 65 85);
 }
 
-.mobile-nav-link:hover {
+.mobile-nav-link:last-child {
+  border-bottom: 0;
+}
+
+.mobile-nav-link:hover,
+.mobile-nav-link.active {
   color: rgb(37 99 235);
+}
+
+.dark .mobile-nav-link:hover,
+.dark .mobile-nav-link.active {
+  color: rgb(147 197 253);
 }
 
 @media (max-width: 768px) {
