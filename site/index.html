@@ -3,8 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Cypsy29 | Immersive Work Project</title>
-  <meta name="description" content="Interactive showcase website for Cypsy29 project publishing on GitHub Pages." />
+  <title>When ChatGPT Has a Face | Cypsy29</title>
+  <meta name="description" content="Do people treat an AI virtual human as a social partner? This project compares playing a game with a virtual human and with another person." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Cypsy29" />
+  <meta property="og:title" content="When ChatGPT Has a Face: Are LLM-Driven Virtual Humans Treated as Social Partners?" />
+  <meta property="og:description" content="Do people treat an AI virtual human as a social partner? This project compares playing a game with a virtual human and with another person." />
+  <meta property="og:url" content="https://cleon-asu.github.io/Cypsy29/" />
+  <meta property="og:image" content="https://cleon-asu.github.io/Cypsy29/assets/img/share-home.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="When ChatGPT Has a Face: Are LLM-Driven Virtual Humans Treated as Social Partners?" />
+  <meta name="twitter:card" content="summary_large_image" />
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script>
     tailwind.config = {
@@ -58,7 +69,7 @@
         <button id="themeToggle" class="icon-btn" aria-label="Toggle dark mode">
           <span class="material-symbols-outlined" id="themeIcon">dark_mode</span>
         </button>
-        <a href="#references" class="hidden sm:inline-flex rounded-full px-5 py-2.5 bg-primary text-white text-sm font-semibold hover:bg-blue-700 transition-colors">Publication</a>
+        <a href="#publications" class="hidden sm:inline-flex rounded-full px-5 py-2.5 bg-primary text-white text-sm font-semibold hover:bg-blue-700 transition-colors">Publications</a>
       </div>
     </div>
   </header>
@@ -70,9 +81,9 @@
           <span class="size-1.5 rounded-full bg-primary animate-pulse"></span>
           Project Home
         </p>
-        <h1 class="mt-6 text-5xl md:text-6xl lg:text-7xl font-display font-bold text-slate-900 dark:text-white leading-[1.08]">
-          <span class="gradient-text">When ChatGPT Has a Face:</span>
-          Are AI Virtual Humans Treated as Social Partners?
+        <h1 class="mt-6 text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-display font-bold text-slate-900 dark:text-white leading-[1.08]">
+          <span class="gradient-text block">When ChatGPT Has a Face:</span>
+          Are <span class="whitespace-nowrap">LLM-Driven</span> Virtual Humans Treated as Social Partners?
         </h1>
 
         <div class="mt-8 mx-auto max-w-5xl text-lg text-slate-700 dark:text-slate-300">
@@ -92,9 +103,9 @@
         </div>
 
         <div class="mt-10 flex flex-wrap justify-center gap-4">
-          <a href="#references" id="publicationBtn" class="action-btn action-btn-primary">
+          <a href="#publications" id="publicationBtn" class="action-btn action-btn-primary">
             <span class="material-symbols-outlined text-xl">description</span>
-            Publication
+            Publications
           </a>
           <a href="6ICHP/index.html" class="action-btn action-btn-alt">
             <span class="material-symbols-outlined text-xl">slideshow</span>
@@ -150,6 +161,32 @@
       </div>
     </section>
 
+    <section id="publications" class="scroll-mt-24 max-w-6xl mx-auto px-6 pb-20 reveal-on-scroll">
+      <h2 class="section-title text-center">Publications</h2>
+      <div class="mt-10 grid md:grid-cols-2 gap-6">
+        <article class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white/80 dark:bg-slate-900/60 p-6 flex flex-col">
+          <p class="text-sm font-semibold text-primary dark:text-blue-400">Journal article, 2026</p>
+          <h3 class="mt-2 text-xl font-display font-bold leading-snug text-slate-900 dark:text-white">Human–AI Social Interaction: A Multimodal Platform Integrating Virtual Humans, LLMs, and Immersive Virtual Reality</h3>
+          <p class="mt-3 text-slate-600 dark:text-slate-300">Alexandre Rodrigues, Carlos Leon, Pedro Gamito and Thomas D. Parsons</p>
+          <p class="mt-1 mb-6 text-slate-600 dark:text-slate-300"><em>Annual Review of CyberTherapy and Telemedicine</em>, 24, 409–415</p>
+          <a href="https://www.arctt.info/volume-24-summer-2026" target="_blank" rel="noreferrer" class="action-btn action-btn-alt self-start mt-auto">
+            <span class="material-symbols-outlined text-xl" aria-hidden="true">open_in_new</span>
+            Open the journal volume
+          </a>
+        </article>
+        <article class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white/80 dark:bg-slate-900/60 p-6 flex flex-col">
+          <p class="text-sm font-semibold text-primary dark:text-blue-400">Preprint, 2026</p>
+          <h3 class="mt-2 text-xl font-display font-bold leading-snug text-slate-900 dark:text-white">How Personas Can Influence Agents to Play Split or Steal</h3>
+          <p class="mt-3 text-slate-600 dark:text-slate-300">Carlos Leon, Alexandre Rodrigues, Pedro Gamito and Thomas D. Parsons</p>
+          <p class="mt-1 mb-6 text-slate-600 dark:text-slate-300">arXiv:2607.05398</p>
+          <a href="https://arxiv.org/abs/2607.05398" target="_blank" rel="noreferrer" class="action-btn action-btn-alt self-start mt-auto">
+            <span class="material-symbols-outlined text-xl" aria-hidden="true">open_in_new</span>
+            Read on arXiv
+          </a>
+        </article>
+      </div>
+    </section>
+
     <section id="references" class="py-16 px-6 bg-background-off/70 dark:bg-slate-900/40 border-y border-slate-200/70 dark:border-slate-800 reveal-on-scroll delay-300">
       <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-8">
         <div>
@@ -163,10 +200,28 @@
           <p id="copyBibtexStatus" class="mt-3 text-sm text-slate-500 dark:text-slate-400"></p>
         </div>
 
-        <div id="related-work">
+        <div id="related-work" class="scroll-mt-24">
           <h3 class="text-2xl font-display font-bold text-slate-900 dark:text-white">Related Work</h3>
-          <ul class="mt-6 space-y-4 text-slate-600 dark:text-slate-300">
-            <li class="rounded-xl border border-slate-200 dark:border-slate-700 bg-white/80 dark:bg-slate-900/60 p-4">WIP</li>
+          <p class="mt-6 text-slate-600 dark:text-slate-300">Two papers by the team give the background to this project.</p>
+          <ul class="mt-4 space-y-4 text-slate-600 dark:text-slate-300 leading-relaxed">
+            <li class="rounded-xl border border-slate-200 dark:border-slate-700 bg-white/80 dark:bg-slate-900/60 p-5">
+              <h4 class="font-semibold text-slate-900 dark:text-white">The platform</h4>
+              <p class="mt-2">
+                <a href="https://www.arctt.info/volume-24-summer-2026" target="_blank" rel="noreferrer" class="font-semibold text-primary dark:text-blue-400 hover:underline">Rodrigues, Leon, Gamito and Parsons (2026)</a>
+                describe the system for comparing the two conditions. People play a repeated Split or Steal game either face to face,
+                using tablets, or in virtual reality with a virtual human that holds a spoken conversation using a large language model.
+                Both versions follow the same steps. Speech, body signals and questionnaire answers are lined up in time, so the two can be compared.
+              </p>
+            </li>
+            <li class="rounded-xl border border-slate-200 dark:border-slate-700 bg-white/80 dark:bg-slate-900/60 p-5">
+              <h4 class="font-semibold text-slate-900 dark:text-white">AI agents with personas</h4>
+              <p class="mt-2">
+                <a href="https://arxiv.org/abs/2607.05398" target="_blank" rel="noreferrer" class="font-semibold text-primary dark:text-blue-400 hover:underline">Leon, Rodrigues, Gamito and Parsons (2026)</a>
+                tested the game without human participants. AI agents given 20 different personas played against a virtual human in European Portuguese.
+                Across 160 sessions, both sides chose Split in about 74% of rounds, and one side exploited the other in fewer than 11%.
+                Results depended on the AI model as well as the persona. They are a baseline for planned studies with people in virtual reality.
+              </p>
+            </li>
           </ul>
         </div>
       </div>

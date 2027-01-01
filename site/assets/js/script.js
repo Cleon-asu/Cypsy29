@@ -172,7 +172,7 @@ function initializeSlideViewer() {
       number,
       src,
       alt: `Slide ${number} from the 6ICHP presentation on personas and Split or Steal.`,
-      caption: `EN: Conference presentation slide ${number}. PT: Diapositivo ${number} da apresentacao da conferencia.`
+      caption: `EN: Conference presentation slide ${number}. PT: Diapositivo ${number} da apresentação da conferência.`
     };
   });
 

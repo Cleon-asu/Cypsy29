@@ -344,6 +344,7 @@ img {
 
 .slide-viewer {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
 }
 
@@ -642,6 +643,7 @@ img {
 
   .slide-thumb {
     min-width: 5rem;
+    width: 7rem;
     flex: 0 0 auto;
     padding: 0.2rem;
   }
